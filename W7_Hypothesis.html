@@ -1043,7 +1043,17 @@ Calculations and Intervals on Original Scale</code></pre>
 </table>
 </div>
 </div>
-<p><span class="math display">\[OR = \frac{\frac{220}{220+2883}}{\frac{6784}{6784+3829}} = 23.22 \]</span></p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a></a>pNeverSmokedCancer <span class="ot">=</span> <span class="dv">220</span> <span class="sc">/</span> (<span class="dv">2883</span> <span class="sc">+</span> <span class="dv">220</span>)</span>
+<span id="cb12-2"><a></a>pCurrentSmokerCancer <span class="ot">=</span> <span class="dv">6784</span> <span class="sc">/</span> (<span class="dv">3829</span> <span class="sc">+</span> <span class="dv">6784</span>)</span>
+<span id="cb12-3"><a></a></span>
+<span id="cb12-4"><a></a>oddsCancerNeverSmoked <span class="ot">&lt;-</span> pNeverSmokedCancer <span class="sc">/</span> (<span class="dv">1</span> <span class="sc">-</span> pNeverSmokedCancer)</span>
+<span id="cb12-5"><a></a></span>
+<span id="cb12-6"><a></a>oddsCancerCurrentSmoker <span class="ot">&lt;-</span> pCurrentSmokerCancer <span class="sc">/</span> (<span class="dv">1</span> <span class="sc">-</span> pCurrentSmokerCancer)</span>
+<span id="cb12-7"><a></a></span>
+<span id="cb12-8"><a></a>oddsRatio <span class="ot">&lt;-</span> oddsCancerCurrentSmoker<span class="sc">/</span>oddsCancerNeverSmoked</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<p><span class="math display">\[OR = \frac{{\frac{6784}{3829}\frac{220}{2883}}} = 23.22 \]</span></p>
 <p>The odds ratio of 23.22 tells us that the odds of developing lung cancer in smokers are roughly 23x higher than that of non-smokers!</p>
 </section>
 <section id="statistical-power" class="slide level2">

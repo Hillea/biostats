@@ -921,7 +921,7 @@ kable(smokingDf, caption="Lung cancer occurrence separately for current smokers 
 ```
 
 ```{r}
-#| echo: false
+#| echo: true
 
 pNeverSmokedCancer = 220 / (2883 + 220)
 pCurrentSmokerCancer = 6784 / (3829 + 6784)
@@ -933,7 +933,7 @@ oddsCancerCurrentSmoker <- pCurrentSmokerCancer / (1 - pCurrentSmokerCancer)
 oddsRatio <- oddsCancerCurrentSmoker/oddsCancerNeverSmoked
 ```
 
-$$OR = \frac{\frac{220}{220+2883}}{\frac{6784}{6784+3829}} = 23.22 $$
+$$OR = \frac{\frac{220}{2883}}{\frac{6784}{3829}} = 23.22 $$
 
 The odds ratio of 23.22 tells us that the odds of developing lung cancer in smokers are roughly 23x higher than that of non-smokers!
 
